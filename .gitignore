@@ -1,0 +1,22 @@
+# 编译产物
+*.exe
+*.pdb
+
+# 备份与临时文件
+*.bak
+*.temp
+*.log
+
+# 未使用的中间素材
+assets/egg_a.png
+assets/egg_open_a.png
+assets/egg_open_b.png
+assets/egg_preview.png
+assets/skin_egg.png
+assets/frames.png
+assets/typing.png
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
