@@ -17,7 +17,7 @@
 
 ## 运行
 
-直接双击 `KomanichiPet.exe`（或从 release 下载）。
+直接下载仓库里的 [dist/KomanichiPet.exe](dist/KomanichiPet.exe)，双击运行即可（12 MB，单文件，无需安装）。
 
 首次运行会出现在屏幕右下角。
 
