@@ -20,3 +20,5 @@ assets/typing.png
 Thumbs.db
 desktop.ini
 .DS_Store
+# 编译好的发布版 exe（保留在仓库里方便直接下载）
+!dist/KomanichiPet.exe
